@@ -35,7 +35,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Project Hub Komunitas DTETI
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mendapatkan informasi penting dan perkenalan setiap komunitas dan event penting yang ada di DTETI
+* **Target Pengguna Utama:** Mahasiswa DTETI
+* **Value Proposition:** Meningkatkan awareness mahasiswa terhadap komunitas dan event yang ada di DTETI yang diharapkan nantinya dapat meningkatkan keaktifan dan kemuan mahasiswa dalam mengikuti hal tersebut.
+* **Diajukan oleh:** 539797
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### D. Administrasi & Layanan Pendukung ⚙️
